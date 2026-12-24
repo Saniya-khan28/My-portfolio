@@ -2,116 +2,150 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Saniya Khan | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Saniya Khan</h1>
-    <p>Front-End Web Developer | HTML | CSS | JavaScript</p>
-    <p>Building responsive and user-friendly websites with clean code and modern design.</p>
+  <header class="hero">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-  <div>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-    
-  </div>
+    <h1>Saniya Khan</h1>
+    <p class="role">Front-End Web Developer | HTML | CSS | JavaScript</p>
+    <p class="tagline">Building responsive and user-friendly websites with clean code and modern design.</p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-solid">View Projects</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
   </header>
 
-  <section class="about">
+  <section id="about" class="about">
     <h2>About Me</h2>
     <p>
       Computer Science graduate passionate about front-end web development.
-      I build clean, responsive websites using HTML, CSS and JavaScript and
-      I'm actively looking for internship opportunities to grow further."
-      I am a quick learner and passionate about continuously improving my abilities.
+      I build clean, responsive websites using HTML, CSS and JavaScript, and I'm
+      actively looking for internship opportunities to grow further. I am a quick
+      learner and passionate about continuously improving my abilities.
     </p>
+    <div class="edu">
+      <strong>Bachelor of Computer Science (2022 - 2025)</strong>
+      <span>Savitribai Phule Pune University (SPPU) | SGPA 8.36</span>
+    </div>
   </section>
 
   <section id="skills" class="skills">
     <h2>Skills</h2>
+    <h4>Front-End</h4>
     <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript (ES6)</li>
+      <li>Responsive Design</li>
+      <li>DOM Manipulation</li>
+      <li>REST API (fetch)</li>
+    </ul>
+    <h4>Tools</h4>
+    <ul>
+      <li>Git &amp; GitHub</li>
+      <li>VS Code</li>
       <li>Figma</li>
       <li>Canva</li>
       <li>MS Excel</li>
-      <li>Git & GitHub</li>
     </ul>
   </section>
 
   <section id="projects" class="projects">
     <h2>Projects</h2>
-    <div class="project">
-      <h3>Artisan Coffee Shop Website</h3>
-      <p>Built a responsive Artisan Coffee Shop website using HTML, CSS, and JavaScript with interactive features, smooth navigation, and a modern user-friendly design.</p>
-      <a href=" https://saniya-khan28.github.io/Coffee-Shop-Web/" target="_blank">
-       View Project
-      </a>
+    <div class="project-grid">
+
+      <article class="project">
+        <img src="images/skycast.png" alt="SkyCast weather dashboard" onerror="this.style.display='none'">
+        <div class="project-body">
+          <h3>SkyCast - Weather Dashboard</h3>
+          <p>Weather app with city search, hourly and 5-day forecast, &deg;C/&deg;F toggle, recent searches and a background theme that changes with the weather. Uses the Open-Meteo API.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span></div>
+          <div class="links">
+            <a href="https://saniya-khan28.github.io/SkyCast-Weather-App/" target="_blank" rel="noopener" class="btn-small">Live Demo</a>
+            <a href="https://github.com/saniya-khan28/SkyCast-Weather-App" target="_blank" rel="noopener" class="btn-small ghost">GitHub Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="images/invoicepro.png" alt="InvoicePro invoice generator" onerror="this.style.display='none'">
+        <div class="project-body">
+          <h3>InvoicePro - Invoice Generator</h3>
+          <p>Invoice generator with a dashboard UI. Add multiple items, apply discount and GST, choose an invoice template and download the invoice as PDF.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="links">
+            <a href="https://saniya-khan28.github.io/Invoice-pro/" target="_blank" rel="noopener" class="btn-small">Live Demo</a>
+            <a href="https://github.com/saniya-khan28/Invoice-pro" target="_blank" rel="noopener" class="btn-small ghost">GitHub Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="images/nayepankh.png" alt="NayePankh Foundation website" onerror="this.style.display='none'">
+        <div class="project-body">
+          <h3>NayePankh Foundation - NGO Website</h3>
+          <p>Responsive single-page website built for the NayePankh Foundation internship selection task, with dark mode, scroll animations, stats counter and a validated contact form.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="links">
+            <a href="https://saniya-khan28.github.io/Nayepankh-foundation-task/" target="_blank" rel="noopener" class="btn-small">Live Demo</a>
+            <a href="https://github.com/saniya-khan28/Nayepankh-foundation-task" target="_blank" rel="noopener" class="btn-small ghost">GitHub Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="images/shecan.png" alt="She Can Foundation website" onerror="this.style.display='none'">
+        <div class="project-body">
+          <h3>She Can Foundation - NGO Website</h3>
+          <p>Responsive single-page website built for the She Can Foundation selection task, with a hero section, programs showcase and a validated contact form.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="links">
+            <a href="https://saniya-khan28.github.io/She-Can-Task/" target="_blank" rel="noopener" class="btn-small">Live Demo</a>
+            <a href="https://github.com/saniya-khan28/She-Can-Task" target="_blank" rel="noopener" class="btn-small ghost">GitHub Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="images/coffeeshop.png" alt="Artisan Coffee Shop website" onerror="this.style.display='none'">
+        <div class="project-body">
+          <h3>Artisan Coffee Shop Website</h3>
+          <p>Responsive coffee shop website with interactive features, smooth navigation and a modern user-friendly design.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="links">
+            <a href="https://saniya-khan28.github.io/Coffee-Shop-Web/" target="_blank" rel="noopener" class="btn-small">Live Demo</a>
+            <a href="https://github.com/saniya-khan28/Coffee-Shop-Web" target="_blank" rel="noopener" class="btn-small ghost">GitHub Code</a>
+          </div>
+        </div>
+      </article>
+
     </div>
-
-    <div class="project">
-      <h3>NayePankh Foundation-NGO Website</h3>
-      <p>Built a responsive single page website for NayePankh Foundation Internship Selection Task Using HTML , CSS ,JS.</p>
-      <a href="https://saniya-khan28.github.io/Nayepankh-foundation-task/ " target="_blank">
-       View Project
-      </a>
-     </div>
- 
-    <div class="project">
-      <h3>She Can Foundatio-NGO Website</h3>
-      <p>Design and develop a responsive single page website for She Can Foundation Selection Task Using HTML , CSS ,JS.</p>
-      <a href="https://saniya-khan28.github.io/She-Can-Task/ " target="_blank">
-       View Project
-      </a>
-    </div>
-    
-    <div class="project">
-      <h3>Calculator</h3>
-      <p> Built a functional calculator using HTML, CSS, and basic JavaScript to perform arithmetic operations.
-      </p>
-      <a href=" https://saniya-khan28.github.io/Calculator/" target="_blank">
-       View Project
-      </a>  
-    </div>
-
-    <div class="project">
-    <h3>Myntra Clone</h3>
-    <p>
-      Designed a responsive Myntra homepage clone using HTML and CSS, focusing on layout, styling, and UI design.
-    </p>
-  </div>
-
-  <div class="project">
-    <h3>Amazon Clone</h3>
-    <p>
-      Created an Amazon homepage clone using HTML and CSS, replicating navigation bar, product sections, and layout.
-    </p>
-  </div>
-
   </section>
 
   <section id="contact" class="contact">
     <h2>Contact</h2>
-   <p>
-  Email :
-  <a href="mailto:sanuukhan28@gmail.com" class="email">sanuukhan28@gmail.com</a>
-</p>
-
-<p>
-  GitHub :
-  <a href="https://github.com/Saniya-Khan28" target="_blank" class="github-btn">
-      GitHub
-    </button>
-  </a>
-</p>
+    <p>Email: <a href="mailto:sanuukhan28@gmail.com" class="email">sanuukhan28@gmail.com</a></p>
+    <div class="contact-buttons">
+      <a href="https://github.com/saniya-khan28" target="_blank" rel="noopener" class="btn-small">GitHub Profile</a>
+      <a href="Saniya_Khan_Resume.pdf" download class="btn-small ghost">Download Resume</a>
+    </div>
   </section>
 
   <footer>
-    <p>© 2026 Saniya Khan| All Rights Reserved</p>
+    <p>&copy; 2026 Saniya Khan | All Rights Reserved</p>
   </footer>
 
 </body>
