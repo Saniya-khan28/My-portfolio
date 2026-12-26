@@ -14,10 +14,10 @@ body {
   background: linear-gradient(135deg, #3C3489, #534AB7);
   color: #EEEDFE;
   text-align: center;
-  padding: 24px 20px 60px;
+  padding: 50px 20px 40px;
 }
 
-.hero nav { margin-bottom: 40px; }
+.hero nav { margin-top: 30px; }
 
 .hero nav a {
   display: inline-block;
